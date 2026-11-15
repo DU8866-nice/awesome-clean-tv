@@ -1,0 +1,33 @@
+name: 推荐项目 / Recommend a project
+description: 推荐一个电视去广告、换桌面或隐私保护的开源项目 / Suggest an open-source project for cleaning up TVs
+title: "[推荐] "
+labels: ["recommendation"]
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub 仓库 / Repository
+      placeholder: owner/name
+    validations:
+      required: true
+  - type: input
+    id: brands
+    attributes:
+      label: 适用的电视或系统 / TVs or systems it supports
+      placeholder: 例如：小米电视、Google TV、LG webOS / e.g. Google TV, LG webOS
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 推荐理由 / Why
+      description: 它解决什么问题？需要电脑还是 root？你实际用过吗？ / What does it fix? Does it need a computer or root? Have you used it?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: 确认 / Checks
+      options:
+        - label: 不是直播源、破解会员内容或来源不明的 APK / It is not a live TV playlist, a paid-content unlocker or an APK of unknown origin
+          required: true
