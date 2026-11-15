@@ -4,7 +4,7 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | needs (pc, ph
 
 ## 一站式清理：Android TV / Google TV / One-stop cleanup for Android TV and Google TV
 
-- https://github.com/Gathin23/cleanyourtv | stars=57896 | pushed=2026-11-14 | needs=pc,ai | undo=yes
+- https://github.com/Gathin23/cleanyourtv | stars=57897 | pushed=2026-11-14 | needs=pc,ai | undo=yes
   - 这一波电视清理的源头：备份、停用广告和遥测、装原生简洁桌面、恢复，一整套脚本和提示词，可以交给 Claude Code、Codex 执行；附机型清单，非 Android 电视也有手动关闭跟踪的指南。
   - Where this wave started: backup, disable ads and telemetry, install a native clean home screen and restore, as scripts and a prompt you can hand to Claude Code or Codex; includes a device list and a guide for non-Android TVs.
 - https://github.com/simbasjungles/free-my-tv | stars=6391 | pushed=2026-11-13 | needs=pc | undo=yes
@@ -14,7 +14,7 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | needs (pc, ph
   - 让旧 Android TV 重新变快：Claude Code 或 Codex 在电脑上操作，你只需在遥控器上按确定；应用只停用不删除，可随时撤销。
   - Makes an old Android TV fast again: Claude Code or Codex does the work from your laptop while you press OK on the remote; apps are turned off, never deleted.
   - caveat: The author warns a few TVs got stuck at the logo or kept restarting; it asks before every change
-- https://github.com/udhaykumarbala/cleanyourtv-app | stars=2157 | pushed=2026-11-03 | needs=phone | undo=yes
+- https://github.com/udhaykumarbala/cleanyourtv-app | stars=2158 | pushed=2026-11-03 | needs=phone | undo=yes
   - CleanYourTV 的社区手机版：手机在 Wi-Fi 里找到电视，先给出清理计划，确认后先建还原点再清理，不需要电脑和 AI。
   - A community phone app for CleanYourTV: it finds the TV on Wi-Fi, shows the plan, makes a restore point and cleans up, with no laptop or AI needed.
 - https://github.com/man15h/tellyscope | stars=2030 | pushed=2026-11-06 | needs=phone | undo=-
@@ -36,7 +36,7 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | needs (pc, ph
 
 ## 国产电视专用 / For Chinese TV brands
 
-- https://github.com/pengchujin/aerial-tv | stars=11878 | pushed=2026-11-15 | needs=pc | undo=yes
+- https://github.com/pengchujin/aerial-tv | stars=11880 | pushed=2026-11-15 | needs=pc | undo=yes
   - 给国产电视的一块干净桌面：仿 Apple TV，没有广告和推荐流，开机自动接管、待机不被清理，扫码用手机整理图标；适合小米、TCL、创维、索尼等。
   - A clean, Apple TV-style launcher for Chinese TVs with no ads or feeds; it takes over at boot, survives standby and can be arranged from your phone. Made for Xiaomi, TCL, Skyworth, Sony and others.
 - https://github.com/wangrongding/tv-fresh | stars=785 | pushed=2026-10-25 | needs=pc,ai | undo=yes
@@ -172,7 +172,7 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | needs (pc, ph
   - Android TV 上最流行的第三方 YouTube 客户端，可跳过广告和赞助片段。
   - The most popular third-party YouTube client for Android TV, with ad and sponsor skipping.
   - caveat: The author announced their build machine was infected and some builds may be affected; only download the latest from F-Droid or the official releases
-- https://github.com/dmunozv04/iSponsorBlockTV | stars=7167 | pushed=2026-11-14 | needs=- | undo=-
+- https://github.com/dmunozv04/iSponsorBlockTV | stars=7168 | pushed=2026-11-14 | needs=- | undo=-
   - 自托管服务，连接电视上的 YouTube 应用，自动跳过赞助和片头片段，适用于各种 YouTube for TV 客户端。
   - A self-hosted service that connects to the YouTube app on your TV and skips sponsors and intros automatically, for YouTube for TV clients.
   - caveat: Needs an always-on computer, NAS or server
@@ -182,7 +182,7 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | needs (pc, ph
 
 ## 全屋网络层拦截 / Network-wide blocking
 
-- https://github.com/pi-hole/pi-hole | stars=62010 | pushed=2026-11-14 | needs=- | undo=-
+- https://github.com/pi-hole/pi-hole | stars=62011 | pushed=2026-11-14 | needs=- | undo=-
   - 最知名的家用 DNS 广告拦截器，整个局域网的设备一起生效。
   - The best-known home DNS ad blocker, covering every device on your network.
 - https://github.com/AdguardTeam/AdGuardHome | stars=38471 | pushed=2026-11-13 | needs=- | undo=-
@@ -206,16 +206,16 @@ Generated from data/tools.yaml. Fields: repo | stars | last push | needs (pc, ph
 
 ## 顺手把手机也清理了 / Clean up your phone too
 
-- https://github.com/RikkaApps/Shizuku | stars=33699 | pushed=2025-06-18 | needs=phone | undo=-
+- https://github.com/RikkaApps/Shizuku | stars=33700 | pushed=2025-06-18 | needs=phone | undo=-
   - 让普通应用通过 ADB 权限调用系统接口，Canta 等免 root 工具都依赖它。
   - Lets normal apps use system APIs with ADB privileges; Canta and other no-root tools rely on it.
-- https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation | stars=10084 | pushed=2026-11-05 | needs=pc | undo=-
+- https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation | stars=10085 | pushed=2026-11-05 | needs=pc | undo=-
   - 跨平台图形界面，通过 ADB 清理未 root 的安卓设备预装应用，附各品牌的建议清单。
   - A cross-platform GUI that debloats non-rooted Android devices over ADB, with recommendations per brand.
 - https://github.com/rddmwmddr/android-ad-cleaner | stars=8041 | pushed=2026-11-14 | needs=pc,ai | undo=yes
   - 关掉国产安卓手机系统里的广告、热搜、资讯推荐和营销推送；桌面客户端插上手机点几下即可，不 root、可还原，也支持 AI 助手执行。
   - Turns off system ads, trending searches, news feeds and marketing pushes on Chinese Android phones; plug in and click in the desktop client, no root, reversible, and agent-friendly.
-- https://github.com/samolego/Canta | stars=7301 | pushed=2026-11-15 | needs=phone | undo=-
+- https://github.com/samolego/Canta | stars=7303 | pushed=2026-11-15 | needs=phone | undo=-
   - 借助 Shizuku 在手机上直接卸载任意应用，不用 root 也不用电脑。
   - Uninstalls any app right on the phone with Shizuku, without root or a computer.
 - https://github.com/aistra0528/Hail | stars=7299 | pushed=2026-10-27 | needs=phone | undo=-

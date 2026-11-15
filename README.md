@@ -231,7 +231,7 @@ Android TV 一般在“设置 → 关于”里连按版本号进入开发者模�
 |---|---|---:|---|
 | [awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) | 基于 Shizuku 的安卓应用合集。 | 10.9k | 2026-11 |
 | [Awesome-Android-TV-FOSS-Apps](https://github.com/Generator/Awesome-Android-TV-FOSS-Apps) | Android TV 开源应用合集。 | 1.7k | 2026-11 |
-| [awesome-webos](https://github.com/tolgakurtuluss/awesome-webos) | LG webOS 应用、桌面、root 工具和教程合集。 | 275 | 2026-11 |
+| [awesome-webos](https://github.com/tolgakurtuluss/awesome-webos) | LG webOS 应用、桌面、root 工具和教程合集。 | 276 | 2026-11 |
 
 <a id="contributing"></a>
 ## 参与贡献

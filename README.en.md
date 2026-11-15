@@ -231,7 +231,7 @@ It picks two or three entries for your brand, the devices you have and the risk 
 |---|---|---:|---|
 | [awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) | Android apps that use Shizuku. | 10.9k | 2026-11 |
 | [Awesome-Android-TV-FOSS-Apps](https://github.com/Generator/Awesome-Android-TV-FOSS-Apps) | Free and open-source Android TV apps. | 1.7k | 2026-11 |
-| [awesome-webos](https://github.com/tolgakurtuluss/awesome-webos) | Apps, launchers, root tools and guides for LG webOS. | 275 | 2026-11 |
+| [awesome-webos](https://github.com/tolgakurtuluss/awesome-webos) | Apps, launchers, root tools and guides for LG webOS. | 276 | 2026-11 |
 
 <a id="contributing"></a>
 ## Contributing
