@@ -2,367 +2,367 @@
  "1zzzzzlll/GrowQuizLauncher": {
   "archived": false,
   "created": "2026-11-04",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-22",
-  "stars": 50
+  "pushed": "2026-11-28",
+  "stars": 51
  },
  "AdguardTeam/AdGuardHome": {
   "archived": false,
   "created": "2016-07-06",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-20",
-  "stars": 38749
+  "pushed": "2026-11-30",
+  "stars": 38962
  },
  "Ansub/tv-detox": {
   "archived": false,
   "created": "2026-10-18",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-10-30",
-  "stars": 2416
+  "stars": 2446
  },
  "Apps2Samsung/Apps2Samsung": {
   "archived": false,
   "created": "2025-05-13",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-23",
-  "stars": 2718
+  "pushed": "2026-11-30",
+  "stars": 2796
  },
  "BeatsAD/quiet-tv": {
   "archived": false,
   "created": "2026-10-18",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-18",
-  "stars": 294
+  "pushed": "2026-11-30",
+  "stars": 312
  },
  "Elaine-Lynn/GenTV": {
   "archived": false,
   "created": "2026-10-28",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-23",
-  "stars": 83
+  "pushed": "2026-11-30",
+  "stars": 236
  },
  "Gathin23/cleanyourtv": {
   "archived": false,
   "created": "2026-10-17",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-22",
-  "stars": 60448
+  "pushed": "2026-11-29",
+  "stars": 62034
  },
  "Generator/Awesome-Android-TV-FOSS-Apps": {
   "archived": false,
   "created": "2023-12-12",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-21",
-  "stars": 1690
+  "pushed": "2026-11-23",
+  "stars": 1706
  },
  "JulioFerrero/own-your-glass": {
   "archived": false,
   "created": "2026-09-14",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-10-27",
-  "stars": 460
+  "stars": 465
  },
  "MuntashirAkon/android-debloat-list": {
   "archived": false,
   "created": "2022-08-09",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "AGPL-3.0",
   "pushed": "2025-12-28",
-  "stars": 502
+  "stars": 503
  },
  "NelsonEU/arn0-tv": {
   "archived": false,
   "created": "2026-10-20",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
   "pushed": "2026-10-22",
-  "stars": 289
+  "stars": 295
  },
  "OmkarK97/webos-vibehack": {
   "archived": false,
   "created": "2026-10-19",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
   "pushed": "2026-10-19",
-  "stars": 382
+  "stars": 389
  },
  "PRProd/HA-Firemote": {
   "archived": false,
   "created": "2022-09-13",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
   "pushed": "2026-03-08",
-  "stars": 1115
+  "stars": 1118
  },
  "Perflyst/PiHoleBlocklist": {
   "archived": false,
   "created": "2018-02-27",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-09-09",
-  "stars": 1050
+  "stars": 1053
  },
  "Pilipala9919/MarcoTV": {
   "archived": false,
   "created": "2026-10-24",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-22",
-  "stars": 96
+  "pushed": "2026-11-30",
+  "stars": 173
  },
  "RF1705/youtube-webos-cobalt-adfree": {
   "archived": false,
   "created": "2026-07-07",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": null,
-  "pushed": "2026-11-19",
-  "stars": 288
+  "pushed": "2026-11-28",
+  "stars": 296
  },
  "Razdva122/clean-your-tv-lg-webos": {
   "archived": false,
   "created": "2026-10-22",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-22",
-  "stars": 445
+  "pushed": "2026-11-30",
+  "stars": 481
  },
  "RikkaApps/Shizuku": {
   "archived": false,
   "created": "2017-05-24",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
   "pushed": "2025-06-18",
-  "stars": 34450
+  "stars": 35154
  },
  "RootMyTV/RootMyTV.github.io": {
   "archived": false,
   "created": "2021-03-18",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-11-20",
-  "stars": 2538
+  "stars": 2546
  },
  "TG-Twilight/AWAvenue-Ads-Rule": {
   "archived": false,
   "created": "2023-03-03",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
   "pushed": "2026-11-22",
-  "stars": 6873
+  "stars": 6924
  },
  "Universal-Debloater-Alliance/universal-android-debloater-next-generation": {
   "archived": false,
   "created": "2023-10-26",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-21",
-  "stars": 10277
+  "pushed": "2026-11-28",
+  "stars": 10437
  },
  "Verlintas/NOIR": {
   "archived": false,
   "created": "2026-10-31",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-21",
-  "stars": 3694
+  "pushed": "2026-11-30",
+  "stars": 3782
  },
  "aistra0528/Hail": {
   "archived": false,
   "created": "2021-08-12",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-19",
-  "stars": 7428
+  "pushed": "2026-11-26",
+  "stars": 7555
  },
  "andrearicci93/vetro": {
   "archived": false,
   "created": "2026-10-11",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-21",
-  "stars": 422
+  "pushed": "2026-11-28",
+  "stars": 508
  },
  "aradhyas8/Plume_Launcher": {
   "archived": false,
   "created": "2026-10-18",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-23",
-  "stars": 398
+  "pushed": "2026-11-28",
+  "stars": 438
  },
  "chadyi/StudyOnTV": {
   "archived": false,
   "created": "2026-11-01",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-22",
-  "stars": 1771
+  "pushed": "2026-11-30",
+  "stars": 1891
  },
  "chris-ritsen/samsung-tv-root": {
   "archived": false,
   "created": "2026-08-17",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Unlicense",
   "pushed": "2026-11-14",
-  "stars": 604
+  "stars": 622
  },
  "danielthejoker18/FreeMyTvWebOS": {
   "archived": false,
   "created": "2026-10-19",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-10-29",
-  "stars": 336
+  "pushed": "2026-11-25",
+  "stars": 343
  },
  "dmunozv04/iSponsorBlockTV": {
   "archived": false,
   "created": "2022-01-15",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-19",
-  "stars": 7316
+  "pushed": "2026-11-27",
+  "stars": 7362
  },
  "ecklf/lg-luma": {
   "archived": false,
   "created": "2026-10-19",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-22",
-  "stars": 426
+  "pushed": "2026-11-27",
+  "stars": 460
  },
  "furkan-bayrak/lg-tv-blocklist": {
   "archived": false,
   "created": "2026-09-09",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "CC-BY-4.0",
   "pushed": "2026-11-18",
-  "stars": 507
+  "stars": 517
  },
  "hagezi/dns-blocklists": {
   "archived": false,
   "created": "2022-04-25",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-23",
-  "stars": 29082
+  "pushed": "2026-11-30",
+  "stars": 29306
  },
  "humblemuzzu/dumbtv": {
   "archived": false,
   "created": "2026-10-18",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-19",
-  "stars": 2225
+  "pushed": "2026-11-30",
+  "stars": 2308
  },
  "iBicha/playlet": {
   "archived": false,
   "created": "2022-10-30",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "AGPL-3.0",
-  "pushed": "2026-11-21",
-  "stars": 822
+  "pushed": "2026-11-28",
+  "stars": 828
  },
  "jagerzhang/PoHW": {
   "archived": false,
   "created": "2026-11-04",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
   "pushed": "2026-11-23",
-  "stars": 119
+  "stars": 124
  },
  "jichun29/glasstv": {
   "archived": false,
   "created": "2026-10-20",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
   "pushed": "2026-10-27",
-  "stars": 102
+  "stars": 101
  },
  "jss8649/quiet-tizen": {
   "archived": false,
   "created": "2026-10-20",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
   "pushed": "2026-10-20",
-  "stars": 571
+  "stars": 576
  },
  "lasharor/cleanyourtv-WebOS": {
   "archived": false,
   "created": "2026-10-21",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-23",
-  "stars": 556
+  "pushed": "2026-11-29",
+  "stars": 580
  },
  "leanbitlab-org/LtvLauncher": {
   "archived": false,
   "created": "2026-01-16",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-23",
-  "stars": 484
+  "pushed": "2026-11-30",
+  "stars": 496
  },
  "lesnolie/Tigris": {
   "archived": false,
   "created": "2026-10-20",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-11-13",
-  "stars": 682
+  "stars": 695
  },
  "man15h/tellyscope": {
   "archived": false,
   "created": "2026-10-22",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-21",
-  "stars": 2214
+  "pushed": "2026-11-26",
+  "stars": 2344
  },
  "mclhm8182/tvhome-zh": {
   "archived": false,
   "created": "2026-10-19",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
   "pushed": "2026-10-27",
-  "stars": 341
+  "stars": 349
  },
  "mihirgupta0900/tv-home": {
   "archived": false,
   "created": "2026-10-18",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
   "pushed": "2026-10-18",
-  "stars": 862
+  "stars": 871
  },
  "nielsvanvelzen/tv-launcher": {
   "archived": false,
   "created": "2021-04-25",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-21",
-  "stars": 501
+  "pushed": "2026-11-27",
+  "stars": 502
  },
  "op7418/guizang-tv": {
   "archived": false,
   "created": "2026-10-20",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-10-22",
-  "stars": 303
+  "stars": 304
  },
  "pengchujin/MacTV": {
   "archived": false,
   "created": "2026-09-17",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-10-01",
   "stars": 94
@@ -370,225 +370,225 @@
  "pengchujin/aerial-tv": {
   "archived": false,
   "created": "2026-10-20",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-23",
-  "stars": 13040
+  "pushed": "2026-11-30",
+  "stars": 13689
  },
  "pi-hole/pi-hole": {
   "archived": false,
   "created": "2014-06-08",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-22",
-  "stars": 62183
+  "pushed": "2026-11-29",
+  "stars": 62300
  },
  "piermark/omarchytv": {
   "archived": false,
   "created": "2026-10-26",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-23",
-  "stars": 559
+  "pushed": "2026-11-28",
+  "stars": 603
  },
  "privacy-protection-tools/anti-AD": {
   "archived": false,
   "created": "2015-10-22",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-22",
-  "stars": 10988
+  "pushed": "2026-11-28",
+  "stars": 11005
  },
  "rddmwmddr/android-ad-cleaner": {
   "archived": false,
   "created": "2026-10-24",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-21",
-  "stars": 8813
+  "pushed": "2026-11-30",
+  "stars": 9144
  },
  "reisxd/TizenBrew": {
   "archived": false,
   "created": "2024-02-03",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
   "pushed": "2026-05-18",
-  "stars": 1754
+  "stars": 1768
  },
  "reisxd/TizenTube": {
   "archived": false,
   "created": "2023-07-13",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
   "pushed": "2026-10-16",
-  "stars": 2575
+  "stars": 2615
  },
  "rorygallagher2024/glasshouse": {
   "archived": false,
   "created": "2026-09-07",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-22",
-  "stars": 2327
+  "pushed": "2026-11-29",
+  "stars": 2444
  },
  "rudra-avatar/Hearth": {
   "archived": false,
   "created": "2026-10-17",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-11-15",
-  "stars": 372
+  "stars": 382
  },
  "samolego/Canta": {
   "archived": false,
   "created": "2023-08-29",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "LGPL-3.0",
-  "pushed": "2026-11-19",
-  "stars": 7695
+  "pushed": "2026-11-26",
+  "stars": 7944
  },
  "seun-novodev/android-tv-debloat-toolkit": {
   "archived": false,
   "created": "2025-04-27",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-10-30",
-  "stars": 834
+  "stars": 837
  },
  "simbasjungles/free-my-tv": {
   "archived": false,
   "created": "2026-10-19",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-11-13",
-  "stars": 6628
+  "stars": 6806
  },
  "sky22333/skyadb": {
   "archived": false,
   "created": "2026-05-26",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
   "pushed": "2026-11-21",
-  "stars": 788
+  "stars": 810
  },
  "techgenius1/tvOS-Launcher": {
   "archived": false,
   "created": "2026-10-28",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-11-22",
-  "stars": 555
+  "pushed": "2026-11-29",
+  "stars": 633
  },
  "theothernt/AerialViews": {
   "archived": false,
   "created": "2020-03-16",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-20",
-  "stars": 1202
+  "pushed": "2026-11-25",
+  "stars": 1218
  },
  "throwaway96/dejavuln-autoroot": {
   "archived": false,
   "created": "2024-04-20",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "AGPL-3.0",
   "pushed": "2026-03-01",
-  "stars": 878
+  "stars": 888
  },
  "throwaway96/faultmanager-autoroot": {
   "archived": false,
   "created": "2025-01-05",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "AGPL-3.0",
   "pushed": "2026-03-01",
-  "stars": 527
+  "stars": 533
  },
  "timschneeb/awesome-shizuku": {
   "archived": false,
   "created": "2022-10-09",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-22",
-  "stars": 10987
+  "pushed": "2026-11-29",
+  "stars": 11078
  },
  "tolgakurtuluss/awesome-webos": {
   "archived": false,
   "created": "2026-10-22",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-20",
-  "stars": 312
+  "pushed": "2026-11-30",
+  "stars": 330
  },
  "truefedex/tv-bro": {
   "archived": false,
   "created": "2017-08-05",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "NOASSERTION",
-  "pushed": "2026-11-20",
-  "stars": 1931
+  "pushed": "2026-11-30",
+  "stars": 1955
  },
  "udhaykumarbala/cleanyourtv-app": {
   "archived": false,
   "created": "2026-10-21",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-11-03",
-  "stars": 2413
+  "stars": 2593
  },
  "virresh/matvt": {
   "archived": false,
   "created": "2021-01-29",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
   "pushed": "2026-01-15",
-  "stars": 394
+  "stars": 398
  },
  "wangrongding/tv-fresh": {
   "archived": false,
   "created": "2026-10-24",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
   "pushed": "2026-10-25",
-  "stars": 806
+  "stars": 815
  },
  "webosbrew/dev-manager-desktop": {
   "archived": false,
   "created": "2021-05-21",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "Apache-2.0",
-  "pushed": "2026-11-14",
-  "stars": 2956
+  "pushed": "2026-11-27",
+  "stars": 2993
  },
  "webosbrew/webos-homebrew-channel": {
   "archived": false,
   "created": "2021-03-19",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-03",
-  "stars": 1797
+  "pushed": "2026-11-24",
+  "stars": 1840
  },
  "wingedpanther/cleanmytv": {
   "archived": false,
   "created": "2026-10-20",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-21",
-  "stars": 748
+  "pushed": "2026-11-27",
+  "stars": 843
  },
  "wingedpanther/openshelf": {
   "archived": false,
   "created": "2026-11-06",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "GPL-3.0",
-  "pushed": "2026-11-22",
-  "stars": 505
+  "pushed": "2026-11-29",
+  "stars": 1152
  },
  "yuliskov/SmartTube": {
   "archived": false,
   "created": "2020-07-28",
-  "fetched": "2026-11-23",
+  "fetched": "2026-11-30",
   "license": "MIT",
-  "pushed": "2026-11-22",
-  "stars": 36570
+  "pushed": "2026-11-29",
+  "stars": 36791
  }
 }

@@ -12,7 +12,7 @@ TV debloating became one of the hottest topics on GitHub in the past month: Clea
 
 This list sorts the projects that work by TV brand and by what you need. Find your method in the table below, and read the warnings before you start.
 
-71 projects · data refreshed 2026-11-23
+71 projects · data refreshed 2026-11-30
 
 ## Contents
 
@@ -69,28 +69,28 @@ This list does not include live TV playlists, APK bundles that unlock paid conte
 
 Disable preinstalled apps, ads and telemetry over network ADB, then switch to a clean home screen. None of these need root.
 
-- **[cleanyourtv](https://github.com/Gathin23/cleanyourtv)** · ★ 60.4k · 💻 🤖 ↩️ 🆕<br>Where this wave started: backup, disable ads and telemetry, install a native clean home screen and restore, as scripts and a prompt you can hand to Claude Code or Codex; includes a device list and a guide for non-Android TVs.<br><sub>updated 2026-11</sub>
-- **[free-my-tv](https://github.com/simbasjungles/free-my-tv)** · ★ 6.6k · 💻 ↩️ 🆕<br>A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen; no root, nothing uninstalled, and one button brings back the factory home.<br><sub>updated 2026-11 · MIT</sub>
+- **[cleanyourtv](https://github.com/Gathin23/cleanyourtv)** · ★ 62.0k · 💻 🤖 ↩️ 🆕<br>Where this wave started: backup, disable ads and telemetry, install a native clean home screen and restore, as scripts and a prompt you can hand to Claude Code or Codex; includes a device list and a guide for non-Android TVs.<br><sub>updated 2026-11</sub>
+- **[free-my-tv](https://github.com/simbasjungles/free-my-tv)** · ★ 6.8k · 💻 ↩️ 🆕<br>A fast, ad-free home screen for Google TV, LG webOS and Samsung Tizen; no root, nothing uninstalled, and one button brings back the factory home.<br><sub>updated 2026-11 · MIT</sub>
+- **[cleanyourtv-app](https://github.com/udhaykumarbala/cleanyourtv-app)** · ★ 2.6k · 📱 ↩️ 🆕<br>A community phone app for CleanYourTV: it finds the TV on Wi-Fi, shows the plan, makes a restore point and cleans up, with no laptop or AI needed.<br><sub>updated 2026-11 · MIT</sub>
 - **[tv-detox](https://github.com/Ansub/tv-detox)** · ★ 2.4k · 💻 🤖 ↩️ 🆕<br>Makes an old Android TV fast again: Claude Code or Codex does the work from your laptop while you press OK on the remote; apps are turned off, never deleted.<br><sub>updated 2026-10 · MIT</sub><br><sub>💡 The author warns a few TVs got stuck at the logo or kept restarting; it asks before every change</sub>
-- **[cleanyourtv-app](https://github.com/udhaykumarbala/cleanyourtv-app)** · ★ 2.4k · 📱 ↩️ 🆕<br>A community phone app for CleanYourTV: it finds the TV on Wi-Fi, shows the plan, makes a restore point and cleans up, with no laptop or AI needed.<br><sub>updated 2026-11 · MIT</sub>
-- **[tellyscope](https://github.com/man15h/tellyscope)** · ★ 2.2k · 📱 🆕<br>Debloat an Android TV, install apps and browse or transfer files, all from your phone, without root or a PC.<br><sub>updated 2026-11 · GPL-3.0</sub>
-- **[tv-home](https://github.com/mihirgupta0900/tv-home)** · ★ 862 · 💻 🤖 ↩️ 🆕<br>Debloats a slow Android TV over Wi-Fi and adds a small Apple TV-style home; on a 2 GB TCL Google TV it disabled 25 apps and cut home-screen memory from 192 MB to 83 MB.<br><sub>updated 2026-10</sub>
-- **[android-tv-debloat-toolkit](https://github.com/seun-novodev/android-tv-debloat-toolkit)** · ★ 834 · 💻<br>A GUI toolkit for Android TV: wireless ADB, debloating TCL and Google TV devices, and APK installs.<br><sub>updated 2026-10 · MIT</sub><br><sub>💡 The author says it is not actively maintained</sub>
-- **[cleanmytv](https://github.com/wingedpanther/cleanmytv)** · ★ 748 · 💻 ↩️ 🆕<br>A free Mac and Windows app that cleans an Android TV over Wi-Fi and installs an ad-free home, with no adb or Python to set up; cleanup lists come from CleanYourTV.<br><sub>updated 2026-11 · MIT</sub>
-- **[GenTV](https://github.com/Elaine-Lynn/GenTV)** · ★ 83 · 📱 ↩️ 🆕<br>An ad-free TV launcher with a phone companion app that installs it, removes preinstalled apps, restores changes and doubles as a remote and keyboard; lists Xiaomi, TCL, Hisense, Skyworth, Sony and more.<br><sub>updated 2026-11 · MIT</sub>
+- **[tellyscope](https://github.com/man15h/tellyscope)** · ★ 2.3k · 📱 🆕<br>Debloat an Android TV, install apps and browse or transfer files, all from your phone, without root or a PC.<br><sub>updated 2026-11 · GPL-3.0</sub>
+- **[tv-home](https://github.com/mihirgupta0900/tv-home)** · ★ 871 · 💻 🤖 ↩️ 🆕<br>Debloats a slow Android TV over Wi-Fi and adds a small Apple TV-style home; on a 2 GB TCL Google TV it disabled 25 apps and cut home-screen memory from 192 MB to 83 MB.<br><sub>updated 2026-10</sub>
+- **[cleanmytv](https://github.com/wingedpanther/cleanmytv)** · ★ 843 · 💻 ↩️ 🆕<br>A free Mac and Windows app that cleans an Android TV over Wi-Fi and installs an ad-free home, with no adb or Python to set up; cleanup lists come from CleanYourTV.<br><sub>updated 2026-11 · MIT</sub>
+- **[android-tv-debloat-toolkit](https://github.com/seun-novodev/android-tv-debloat-toolkit)** · ★ 837 · 💻<br>A GUI toolkit for Android TV: wireless ADB, debloating TCL and Google TV devices, and APK installs.<br><sub>updated 2026-10 · MIT</sub><br><sub>💡 The author says it is not actively maintained</sub>
+- **[GenTV](https://github.com/Elaine-Lynn/GenTV)** · ★ 236 · 📱 ↩️ 🆕<br>An ad-free TV launcher with a phone companion app that installs it, removes preinstalled apps, restores changes and doubles as a remote and keyboard; lists Xiaomi, TCL, Hisense, Skyworth, Sony and more.<br><sub>updated 2026-11 · MIT</sub>
 
 <a id="cat-china"></a>
 ## For Chinese TV brands
 
 Launchers and guides for Xiaomi, TCL, Hisense, Skyworth and other Chinese brands. Enabling ADB differs by brand; aerial-tv's README has a table per brand.
 
-- **[aerial-tv](https://github.com/pengchujin/aerial-tv)** · ★ 13.0k · 💻 ↩️ 🆕<br>A clean, Apple TV-style launcher for Chinese TVs with no ads or feeds; it takes over at boot, survives standby and can be arranged from your phone. Made for Xiaomi, TCL, Skyworth, Sony and others.<br><sub>updated 2026-11 · MIT</sub>
-- **[tv-fresh](https://github.com/wangrongding/tv-fresh)** · ★ 806 · 💻 🤖 ↩️ 🆕<br>An agent skill and scripts for China-market Xiaomi TVs (MIUI TV) that remove ads and preinstalled apps and swap the launcher, with an undo command for every step.<br><sub>updated 2026-10 · MIT</sub><br><sub>💡 OTA updates can bring ad components back; rerun it afterwards</sub>
-- **[tvhome-zh](https://github.com/mclhm8182/tvhome-zh)** · ★ 341 · 🆕<br>A Chinese fork of the Apple TV-style launcher that turns settings which needed config edits and rebuilds into remote-control options.<br><sub>updated 2026-10</sub>
-- **[guizang-tv](https://github.com/op7418/guizang-tv)** · ★ 303 · 🆕<br>GuiZang TV, a simple launcher for China-market Xiaomi TVs with large text, rotating wallpapers and one-click HDMI inputs for consoles and Apple TV.<br><sub>updated 2026-10 · MIT</sub>
-- **[quiet-tv](https://github.com/BeatsAD/quiet-tv)** · ★ 294 · 🆕<br>A light launcher for Chinese TVs with apps, inputs, wallpapers, weather and app management; no ads, no feed, no account or root; based on CleanYourTV.<br><sub>updated 2026-11 · MIT</sub>
-- **[glasstv](https://github.com/jichun29/glasstv)** · ★ 102 · 🆕<br>GlassTV, an ad-free launcher with wallpapers, a flip-clock screensaver and a control center, plus a lite build for Android 4.4.<br><sub>updated 2026-10</sub>
-- **[MarcoTV](https://github.com/Pilipala9919/MarcoTV)** · ★ 96 · 🆕<br>A free, open-source Android TV launcher with card rows, a clock screensaver, landscape wallpapers and many remote-friendly settings.<br><sub>updated 2026-11 · GPL-3.0</sub>
+- **[aerial-tv](https://github.com/pengchujin/aerial-tv)** · ★ 13.7k · 💻 ↩️ 🆕<br>A clean, Apple TV-style launcher for Chinese TVs with no ads or feeds; it takes over at boot, survives standby and can be arranged from your phone. Made for Xiaomi, TCL, Skyworth, Sony and others.<br><sub>updated 2026-11 · MIT</sub>
+- **[tv-fresh](https://github.com/wangrongding/tv-fresh)** · ★ 815 · 💻 🤖 ↩️ 🆕<br>An agent skill and scripts for China-market Xiaomi TVs (MIUI TV) that remove ads and preinstalled apps and swap the launcher, with an undo command for every step.<br><sub>updated 2026-10 · MIT</sub><br><sub>💡 OTA updates can bring ad components back; rerun it afterwards</sub>
+- **[tvhome-zh](https://github.com/mclhm8182/tvhome-zh)** · ★ 349 · 🆕<br>A Chinese fork of the Apple TV-style launcher that turns settings which needed config edits and rebuilds into remote-control options.<br><sub>updated 2026-10</sub>
+- **[quiet-tv](https://github.com/BeatsAD/quiet-tv)** · ★ 312 · 🆕<br>A light launcher for Chinese TVs with apps, inputs, wallpapers, weather and app management; no ads, no feed, no account or root; based on CleanYourTV.<br><sub>updated 2026-11 · MIT</sub>
+- **[guizang-tv](https://github.com/op7418/guizang-tv)** · ★ 304 · 🆕<br>GuiZang TV, a simple launcher for China-market Xiaomi TVs with large text, rotating wallpapers and one-click HDMI inputs for consoles and Apple TV.<br><sub>updated 2026-10 · MIT</sub>
+- **[MarcoTV](https://github.com/Pilipala9919/MarcoTV)** · ★ 173 · 🆕<br>A free, open-source Android TV launcher with card rows, a clock screensaver, landscape wallpapers and many remote-friendly settings.<br><sub>updated 2026-11 · GPL-3.0</sub>
+- **[glasstv](https://github.com/jichun29/glasstv)** · ★ 101 · 🆕<br>GlassTV, an ad-free launcher with wallpapers, a flip-clock screensaver and a control center, plus a lite build for Android 4.4.<br><sub>updated 2026-10</sub>
 
 <a id="cat-launchers"></a>
 ## Ad-free launchers
@@ -98,17 +98,17 @@ Launchers and guides for Xiaomi, TCL, Hisense, Skyworth and other Chinese brands
 If you only want a new home screen without touching system apps, a third-party launcher is enough. Some TVs need ADB to make it the default.
 
 - **[AerialViews](https://github.com/theothernt/AerialViews)** · ★ 1.2k<br>An Apple TV aerial-style screensaver for Android and Google TV, Fire TV and Nvidia Shield.<br><sub>updated 2026-11</sub>
-- **[Tigris](https://github.com/lesnolie/Tigris)** · ★ 682 · 🆕<br>A tvOS-style Android TV home with a glass dock, Top Shelf content, a frosted control center and a photo screensaver, plus a compatibility Guard build.<br><sub>updated 2026-11 · MIT</sub>
-- **[omarchytv](https://github.com/piermark/omarchytv)** · ★ 559 · 🆕<br>An Omarchy-style tiling launcher for Android TV, LG webOS and Samsung Tizen, with 32 themes and a phone-based wireless installer.<br><sub>updated 2026-11</sub>
-- **[tvOS-Launcher](https://github.com/techgenius1/tvOS-Launcher)** · ★ 555 · 🆕<br>A lightweight tvOS-style launcher in pure Java with no third-party runtime dependencies and almost no background CPU.<br><sub>updated 2026-11 · Apache-2.0</sub>
-- **[tv-launcher](https://github.com/nielsvanvelzen/tv-launcher)** · ★ 501<br>An experimental big-screen launcher to replace the default home on devices like the Nvidia Shield or Chromecast with Google TV.<br><sub>updated 2026-11 · GPL-3.0</sub><br><sub>💡 Still in early development</sub>
-- **[LtvLauncher](https://github.com/leanbitlab-org/LtvLauncher)** · ★ 484<br>A fast, private, customizable Android TV launcher forked from FLauncher.<br><sub>updated 2026-11 · GPL-3.0</sub>
-- **[Plume_Launcher](https://github.com/aradhyas8/Plume_Launcher)** · ★ 398 · 🆕<br>A minimal, ad-free launcher with just your apps and what you were watching; no account or tracking, about 0.4 MB.<br><sub>updated 2026-11 · GPL-3.0</sub>
+- **[Tigris](https://github.com/lesnolie/Tigris)** · ★ 695 · 🆕<br>A tvOS-style Android TV home with a glass dock, Top Shelf content, a frosted control center and a photo screensaver, plus a compatibility Guard build.<br><sub>updated 2026-11 · MIT</sub>
+- **[tvOS-Launcher](https://github.com/techgenius1/tvOS-Launcher)** · ★ 633 · 🆕<br>A lightweight tvOS-style launcher in pure Java with no third-party runtime dependencies and almost no background CPU.<br><sub>updated 2026-11 · Apache-2.0</sub>
+- **[omarchytv](https://github.com/piermark/omarchytv)** · ★ 603 · 🆕<br>An Omarchy-style tiling launcher for Android TV, LG webOS and Samsung Tizen, with 32 themes and a phone-based wireless installer.<br><sub>updated 2026-11</sub>
+- **[tv-launcher](https://github.com/nielsvanvelzen/tv-launcher)** · ★ 502<br>An experimental big-screen launcher to replace the default home on devices like the Nvidia Shield or Chromecast with Google TV.<br><sub>updated 2026-11 · GPL-3.0</sub><br><sub>💡 Still in early development</sub>
+- **[LtvLauncher](https://github.com/leanbitlab-org/LtvLauncher)** · ★ 496<br>A fast, private, customizable Android TV launcher forked from FLauncher.<br><sub>updated 2026-11 · GPL-3.0</sub>
+- **[Plume_Launcher](https://github.com/aradhyas8/Plume_Launcher)** · ★ 438 · 🆕<br>A minimal, ad-free launcher with just your apps and what you were watching; no account or tracking, about 0.4 MB.<br><sub>updated 2026-11 · GPL-3.0</sub>
 
 <a id="cat-firetv"></a>
 ## Amazon Fire TV
 
-- **[dumbtv](https://github.com/humblemuzzu/dumbtv)** · ★ 2.2k · 💻 ↩️ 🆕<br>Removes ads, tracking and clutter from a Fire TV over ADB while keeping your apps and HDMI inputs; no root, and one command undoes it all.<br><sub>updated 2026-11</sub>
+- **[dumbtv](https://github.com/humblemuzzu/dumbtv)** · ★ 2.3k · 💻 ↩️ 🆕<br>Removes ads, tracking and clutter from a Fire TV over ADB while keeping your apps and HDMI inputs; no root, and one command undoes it all.<br><sub>updated 2026-11</sub>
 
 <a id="cat-webos"></a>
 ## LG webOS
@@ -117,75 +117,75 @@ LG TVs are more locked down: without root you can only install apps and launcher
 
 - **[dev-manager-desktop](https://github.com/webosbrew/dev-manager-desktop)** · ★ 3.0k · 💻<br>A desktop tool for LG TVs in Developer Mode or rooted: install apps, keep Dev Mode alive and more.<br><sub>updated 2026-11 · Apache-2.0</sub>
 - **[RootMyTV.github.io](https://github.com/RootMyTV/RootMyTV.github.io)** · ★ 2.5k · 🔓<br>The original one-click root for LG webOS TVs that installs Homebrew Channel.<br><sub>updated 2026-11 · MIT</sub><br><sub>💡 Its README says it is unlikely to work on your TV</sub>
-- **[glasshouse](https://github.com/rorygallagher2024/glasshouse)** · ★ 2.3k · 🔓<br>A dashboard for rooted LG TVs with privacy controls, debloating, ad and telemetry blocking and a Home Assistant bridge.<br><sub>updated 2026-11 · MIT</sub>
+- **[glasshouse](https://github.com/rorygallagher2024/glasshouse)** · ★ 2.4k · 🔓<br>A dashboard for rooted LG TVs with privacy controls, debloating, ad and telemetry blocking and a Home Assistant bridge.<br><sub>updated 2026-11 · MIT</sub>
 - **[webos-homebrew-channel](https://github.com/webosbrew/webos-homebrew-channel)** · ★ 1.8k<br>The unofficial webOS homebrew store and root tooling that most LG projects build on.<br><sub>updated 2026-11 · MIT</sub>
-- **[dejavuln-autoroot](https://github.com/throwaway96/dejavuln-autoroot)** · ★ 878 · 🔓<br>Roots LG TVs through DejaVuln and installs Homebrew Channel, for webOS 3.5 and newer.<br><sub>updated 2026-03 · AGPL-3.0</sub><br><sub>💡 Patched on 2024 models and recent firmware for most webOS 5+ TVs</sub>
-- **[cleanyourtv-WebOS](https://github.com/lasharor/cleanyourtv-WebOS)** · ★ 556 · 🔓 ↩️ 🆕<br>A fast home screen for rooted LG TVs with an optional debloat of LG ads and telemetry; system files are untouched and a reboot brings LG's home back.<br><sub>updated 2026-11</sub>
-- **[faultmanager-autoroot](https://github.com/throwaway96/faultmanager-autoroot)** · ★ 527 · 🔓<br>Roots LG TVs through a faultmanager vulnerability and installs Homebrew Channel, for webOS 4.0 to 10.0.<br><sub>updated 2026-03 · AGPL-3.0</sub><br><sub>💡 Whether it works depends on your firmware</sub>
-- **[own-your-glass](https://github.com/JulioFerrero/own-your-glass)** · ★ 460 · 🔓<br>Hardens a rooted LG TV: disables the microphones and screen-capture leak, blocks ad and telemetry endpoints and debloats unused services.<br><sub>updated 2026-10 · MIT</sub>
-- **[clean-your-tv-lg-webos](https://github.com/Razdva122/clean-your-tv-lg-webos)** · ★ 445 · 💻 🆕<br>A personal home screen for LG webOS with your apps, your order and a configurable dock, without sponsored rows; the computer can be switched off after setup.<br><sub>updated 2026-11</sub><br><sub>💡 No root; replaces the launcher only and does not remove ads elsewhere on LG screens</sub>
-- **[lg-luma](https://github.com/ecklf/lg-luma)** · ★ 426 · 🔓 🆕<br>A native Apple TV-style launcher for rooted LG TVs with weather and a favorites dock.<br><sub>updated 2026-11 · MIT</sub>
-- **[webos-vibehack](https://github.com/OmkarK97/webos-vibehack)** · ★ 382 · 🆕<br>A webOS port of the Apple TV-style launcher, installed through LG Developer Mode, with notes on how it differs from Android.<br><sub>updated 2026-10</sub>
-- **[Hearth](https://github.com/rudra-avatar/Hearth)** · ★ 372 · 🆕<br>A calm webOS home with a clock, date, weather and one row of apps and inputs, from webOS 3 to the latest versions.<br><sub>updated 2026-11 · MIT</sub>
-- **[FreeMyTvWebOS](https://github.com/danielthejoker18/FreeMyTvWebOS)** · ★ 336 · 🆕<br>Free My TV for LG: an ad-free 60 fps home with a frosted app shelf and live weather, no root required.<br><sub>updated 2026-10 · MIT</sub>
-- **[youtube-webos-cobalt-adfree](https://github.com/RF1705/youtube-webos-cobalt-adfree)** · ★ 288<br>An unofficial YouTube client for LG webOS with ad blocking and SponsorBlock.<br><sub>updated 2026-11</sub>
+- **[dejavuln-autoroot](https://github.com/throwaway96/dejavuln-autoroot)** · ★ 888 · 🔓<br>Roots LG TVs through DejaVuln and installs Homebrew Channel, for webOS 3.5 and newer.<br><sub>updated 2026-03 · AGPL-3.0</sub><br><sub>💡 Patched on 2024 models and recent firmware for most webOS 5+ TVs</sub>
+- **[cleanyourtv-WebOS](https://github.com/lasharor/cleanyourtv-WebOS)** · ★ 580 · 🔓 ↩️ 🆕<br>A fast home screen for rooted LG TVs with an optional debloat of LG ads and telemetry; system files are untouched and a reboot brings LG's home back.<br><sub>updated 2026-11</sub>
+- **[faultmanager-autoroot](https://github.com/throwaway96/faultmanager-autoroot)** · ★ 533 · 🔓<br>Roots LG TVs through a faultmanager vulnerability and installs Homebrew Channel, for webOS 4.0 to 10.0.<br><sub>updated 2026-03 · AGPL-3.0</sub><br><sub>💡 Whether it works depends on your firmware</sub>
+- **[clean-your-tv-lg-webos](https://github.com/Razdva122/clean-your-tv-lg-webos)** · ★ 481 · 💻 🆕<br>A personal home screen for LG webOS with your apps, your order and a configurable dock, without sponsored rows; the computer can be switched off after setup.<br><sub>updated 2026-11</sub><br><sub>💡 No root; replaces the launcher only and does not remove ads elsewhere on LG screens</sub>
+- **[own-your-glass](https://github.com/JulioFerrero/own-your-glass)** · ★ 465 · 🔓<br>Hardens a rooted LG TV: disables the microphones and screen-capture leak, blocks ad and telemetry endpoints and debloats unused services.<br><sub>updated 2026-10 · MIT</sub>
+- **[lg-luma](https://github.com/ecklf/lg-luma)** · ★ 460 · 🔓 🆕<br>A native Apple TV-style launcher for rooted LG TVs with weather and a favorites dock.<br><sub>updated 2026-11 · MIT</sub>
+- **[webos-vibehack](https://github.com/OmkarK97/webos-vibehack)** · ★ 389 · 🆕<br>A webOS port of the Apple TV-style launcher, installed through LG Developer Mode, with notes on how it differs from Android.<br><sub>updated 2026-10</sub>
+- **[Hearth](https://github.com/rudra-avatar/Hearth)** · ★ 382 · 🆕<br>A calm webOS home with a clock, date, weather and one row of apps and inputs, from webOS 3 to the latest versions.<br><sub>updated 2026-11 · MIT</sub>
+- **[FreeMyTvWebOS](https://github.com/danielthejoker18/FreeMyTvWebOS)** · ★ 343 · 🆕<br>Free My TV for LG: an ad-free 60 fps home with a frosted app shelf and live weather, no root required.<br><sub>updated 2026-11 · MIT</sub>
+- **[youtube-webos-cobalt-adfree](https://github.com/RF1705/youtube-webos-cobalt-adfree)** · ★ 296<br>An unofficial YouTube client for LG webOS with ad blocking and SponsorBlock.<br><sub>updated 2026-11</sub>
 
 <a id="cat-tizen"></a>
 ## Samsung Tizen
 
 Samsung TVs side-load apps through Developer Mode, which usually needs a computer on the same network.
 
-- **[Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung)** · ★ 2.7k<br>Side-loads apps onto Samsung TVs, projectors and smart monitors: finds the TV, makes the signing certificate and installs, with a community catalog of 130+ apps.<br><sub>updated 2026-11 · GPL-3.0</sub>
+- **[Apps2Samsung](https://github.com/Apps2Samsung/Apps2Samsung)** · ★ 2.8k<br>Side-loads apps onto Samsung TVs, projectors and smart monitors: finds the TV, makes the signing certificate and installs, with a community catalog of 130+ apps.<br><sub>updated 2026-11 · GPL-3.0</sub>
 - **[TizenTube](https://github.com/reisxd/TizenTube)** · ★ 2.6k<br>Removes YouTube ads and adds SponsorBlock on Samsung TVs; now also works as a standalone app.<br><sub>updated 2026-10 · GPL-3.0</sub>
 - **[TizenBrew](https://github.com/reisxd/TizenBrew)** · ★ 1.8k<br>Installs modded apps such as TizenTube on Samsung TVs in one click, without fighting Tizen Studio.<br><sub>updated 2026-05 · GPL-3.0</sub>
-- **[samsung-tv-root](https://github.com/chris-ritsen/samsung-tv-root)** · ★ 604 · 🔓<br>Root exploits and mods the author built for their own two Samsung TVs, a QN90B and a QN90F.<br><sub>updated 2026-11 · Unlicense</sub><br><sub>💡 Only for those two models</sub>
-- **[quiet-tizen](https://github.com/jss8649/quiet-tizen)** · ★ 571 · ↩️ 🆕<br>A hands-on guide to making a Samsung TV quieter and better as an HDMI display, with a native launcher and reversible cleanup tools.<br><sub>updated 2026-10</sub><br><sub>💡 Documented on one 2025 U8000F</sub>
-- **[vetro](https://github.com/andrearicci93/vetro)** · ★ 422 · 🆕<br>An all-in-one Samsung TV manager with a minimal launcher, privacy switches and remote remapping, run from any browser on your network.<br><sub>updated 2026-11 · MIT</sub>
-- **[arn0-tv](https://github.com/NelsonEU/arn0-tv)** · ★ 289 · 🆕<br>A quiet Samsung TV home with just a clock, a row of apps and a row of consoles.<br><sub>updated 2026-10</sub><br><sub>💡 Built for and tested on the author's own TV</sub>
+- **[samsung-tv-root](https://github.com/chris-ritsen/samsung-tv-root)** · ★ 622 · 🔓<br>Root exploits and mods the author built for their own two Samsung TVs, a QN90B and a QN90F.<br><sub>updated 2026-11 · Unlicense</sub><br><sub>💡 Only for those two models</sub>
+- **[quiet-tizen](https://github.com/jss8649/quiet-tizen)** · ★ 576 · ↩️ 🆕<br>A hands-on guide to making a Samsung TV quieter and better as an HDMI display, with a native launcher and reversible cleanup tools.<br><sub>updated 2026-10</sub><br><sub>💡 Documented on one 2025 U8000F</sub>
+- **[vetro](https://github.com/andrearicci93/vetro)** · ★ 508 · 🆕<br>An all-in-one Samsung TV manager with a minimal launcher, privacy switches and remote remapping, run from any browser on your network.<br><sub>updated 2026-11 · MIT</sub>
+- **[arn0-tv](https://github.com/NelsonEU/arn0-tv)** · ★ 295 · 🆕<br>A quiet Samsung TV home with just a clock, a row of apps and a row of consoles.<br><sub>updated 2026-10</sub><br><sub>💡 Built for and tested on the author's own TV</sub>
 
 <a id="cat-youtube"></a>
 ## YouTube without ads, and Roku
 
 For LG and Samsung options, see the webOS and Tizen sections above.
 
-- **[SmartTube](https://github.com/yuliskov/SmartTube)** · ★ 36.6k<br>The most popular third-party YouTube client for Android TV, with ad and sponsor skipping.<br><sub>updated 2026-11 · MIT</sub><br><sub>💡 The author announced their build machine was infected and some builds may be affected; only download the latest from F-Droid or the official releases</sub>
-- **[iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV)** · ★ 7.3k<br>A self-hosted service that connects to the YouTube app on your TV and skips sponsors and intros automatically, for YouTube for TV clients.<br><sub>updated 2026-11 · GPL-3.0</sub><br><sub>💡 Needs an always-on computer, NAS or server</sub>
-- **[playlet](https://github.com/iBicha/playlet)** · ★ 822<br>A privacy-focused unofficial YouTube client for Roku.<br><sub>updated 2026-11 · AGPL-3.0</sub>
+- **[SmartTube](https://github.com/yuliskov/SmartTube)** · ★ 36.8k<br>The most popular third-party YouTube client for Android TV, with ad and sponsor skipping.<br><sub>updated 2026-11 · MIT</sub><br><sub>💡 The author announced their build machine was infected and some builds may be affected; only download the latest from F-Droid or the official releases</sub>
+- **[iSponsorBlockTV](https://github.com/dmunozv04/iSponsorBlockTV)** · ★ 7.4k<br>A self-hosted service that connects to the YouTube app on your TV and skips sponsors and intros automatically, for YouTube for TV clients.<br><sub>updated 2026-11 · GPL-3.0</sub><br><sub>💡 Needs an always-on computer, NAS or server</sub>
+- **[playlet](https://github.com/iBicha/playlet)** · ★ 828<br>A privacy-focused unofficial YouTube client for Roku.<br><sub>updated 2026-11 · AGPL-3.0</sub>
 
 <a id="cat-network"></a>
 ## Network-wide blocking
 
 Run DNS blocking on an always-on device (Raspberry Pi, NAS or router) and it covers the TV, phones and boxes without touching the TV. It can break some apps; allowlist domains when that happens.
 
-- **[pi-hole](https://github.com/pi-hole/pi-hole)** · ★ 62.2k<br>The best-known home DNS ad blocker, covering every device on your network.<br><sub>updated 2026-11</sub>
-- **[AdGuardHome](https://github.com/AdguardTeam/AdGuardHome)** · ★ 38.7k<br>A network-wide ad and tracker blocking DNS server with a built-in web UI.<br><sub>updated 2026-11 · GPL-3.0</sub>
-- **[dns-blocklists](https://github.com/hagezi/dns-blocklists)** · ★ 29.1k<br>Actively maintained, clearly tiered DNS blocklists.<br><sub>updated 2026-11 · GPL-3.0</sub>
+- **[pi-hole](https://github.com/pi-hole/pi-hole)** · ★ 62.3k<br>The best-known home DNS ad blocker, covering every device on your network.<br><sub>updated 2026-11</sub>
+- **[AdGuardHome](https://github.com/AdguardTeam/AdGuardHome)** · ★ 39.0k<br>A network-wide ad and tracker blocking DNS server with a built-in web UI.<br><sub>updated 2026-11 · GPL-3.0</sub>
+- **[dns-blocklists](https://github.com/hagezi/dns-blocklists)** · ★ 29.3k<br>Actively maintained, clearly tiered DNS blocklists.<br><sub>updated 2026-11 · GPL-3.0</sub>
 - **[anti-AD](https://github.com/privacy-protection-tools/anti-AD)** · ★ 11.0k<br>An ad filter list aimed at Chinese-language sites, for AdGuard Home, Pi-hole, dnsmasq and more.<br><sub>updated 2026-11 · MIT</sub>
 - **[AWAvenue-Ads-Rule](https://github.com/TG-Twilight/AWAvenue-Ads-Rule)** · ★ 6.9k<br>AWAvenue ad rules for AdGuard Home, AdAway, hosts, mosdns and other popular blockers, focused on Chinese apps.<br><sub>updated 2026-11 · GPL-3.0</sub>
 - **[PiHoleBlocklist](https://github.com/Perflyst/PiHoleBlocklist)** · ★ 1.1k<br>Blocklists for services other lists miss, including Fire TV and smart TV lists.<br><sub>updated 2026-09 · MIT</sub>
-- **[lg-tv-blocklist](https://github.com/furkan-bayrak/lg-tv-blocklist)** · ★ 507<br>A DNS blocklist for LG webOS telemetry, ads and phone-home traffic, with evidence for each entry and safe and strict tiers.<br><sub>updated 2026-11 · CC-BY-4.0</sub>
+- **[lg-tv-blocklist](https://github.com/furkan-bayrak/lg-tv-blocklist)** · ★ 517<br>A DNS blocklist for LG webOS telemetry, ads and phone-home traffic, with evidence for each entry and safe and strict tiers.<br><sub>updated 2026-11 · CC-BY-4.0</sub>
 
 <a id="cat-phone"></a>
 ## Clean up your phone too
 
 The same ADB approach also works for system ads and bloat on Android phones.
 
-- **[Shizuku](https://github.com/RikkaApps/Shizuku)** · ★ 34.5k · 📱 💤<br>Lets normal apps use system APIs with ADB privileges; Canta and other no-root tools rely on it.<br><sub>updated 2025-06 · Apache-2.0</sub>
-- **[universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation)** · ★ 10.3k · 💻<br>A cross-platform GUI that debloats non-rooted Android devices over ADB, with recommendations per brand.<br><sub>updated 2026-11 · GPL-3.0</sub>
-- **[android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner)** · ★ 8.8k · 💻 🤖 ↩️ 🆕<br>Turns off system ads, trending searches, news feeds and marketing pushes on Chinese Android phones; plug in and click in the desktop client, no root, reversible, and agent-friendly.<br><sub>updated 2026-11 · MIT</sub>
-- **[Canta](https://github.com/samolego/Canta)** · ★ 7.7k · 📱<br>Uninstalls any app right on the phone with Shizuku, without root or a computer.<br><sub>updated 2026-11 · LGPL-3.0</sub>
-- **[Hail](https://github.com/aistra0528/Hail)** · ★ 7.4k · 📱<br>Disable, hide, suspend or uninstall Android apps without root.<br><sub>updated 2026-11 · GPL-3.0</sub>
-- **[NOIR](https://github.com/Verlintas/NOIR)** · ★ 3.7k · 💻 ↩️ 🆕<br>A desktop audit of an Android phone over adb: permissions, reporting endpoints and data flows, with reversible fixes.<br><sub>updated 2026-11 · MIT</sub>
-- **[android-debloat-list](https://github.com/MuntashirAkon/android-debloat-list)** · ★ 502<br>A detailed list of Android apps you can debloat, with suggestions and known risks.<br><sub>updated 2025-12 · AGPL-3.0</sub>
+- **[Shizuku](https://github.com/RikkaApps/Shizuku)** · ★ 35.2k · 📱 💤<br>Lets normal apps use system APIs with ADB privileges; Canta and other no-root tools rely on it.<br><sub>updated 2025-06 · Apache-2.0</sub>
+- **[universal-android-debloater-next-generation](https://github.com/Universal-Debloater-Alliance/universal-android-debloater-next-generation)** · ★ 10.4k · 💻<br>A cross-platform GUI that debloats non-rooted Android devices over ADB, with recommendations per brand.<br><sub>updated 2026-11 · GPL-3.0</sub>
+- **[android-ad-cleaner](https://github.com/rddmwmddr/android-ad-cleaner)** · ★ 9.1k · 💻 🤖 ↩️ 🆕<br>Turns off system ads, trending searches, news feeds and marketing pushes on Chinese Android phones; plug in and click in the desktop client, no root, reversible, and agent-friendly.<br><sub>updated 2026-11 · MIT</sub>
+- **[Canta](https://github.com/samolego/Canta)** · ★ 7.9k · 📱<br>Uninstalls any app right on the phone with Shizuku, without root or a computer.<br><sub>updated 2026-11 · LGPL-3.0</sub>
+- **[Hail](https://github.com/aistra0528/Hail)** · ★ 7.6k · 📱<br>Disable, hide, suspend or uninstall Android apps without root.<br><sub>updated 2026-11 · GPL-3.0</sub>
+- **[NOIR](https://github.com/Verlintas/NOIR)** · ★ 3.8k · 💻 ↩️ 🆕<br>A desktop audit of an Android phone over adb: permissions, reporting endpoints and data flows, with reversible fixes.<br><sub>updated 2026-11 · MIT</sub>
+- **[android-debloat-list](https://github.com/MuntashirAkon/android-debloat-list)** · ★ 503<br>A detailed list of Android apps you can debloat, with suggestions and known risks.<br><sub>updated 2025-12 · AGPL-3.0</sub>
 
 <a id="cat-tools"></a>
 ## Remotes, app installs and utilities
 
-- **[tv-bro](https://github.com/truefedex/tv-bro)** · ★ 1.9k<br>A web browser built for TV remotes, with tabs, bookmarks and voice search.<br><sub>updated 2026-11</sub>
+- **[tv-bro](https://github.com/truefedex/tv-bro)** · ★ 2.0k<br>A web browser built for TV remotes, with tabs, bookmarks and voice search.<br><sub>updated 2026-11</sub>
+- **[openshelf](https://github.com/wingedpanther/openshelf)** · ★ 1.2k · 🆕<br>An app store for Android TV that installs open-source TV apps from GitHub releases using only the remote.<br><sub>updated 2026-11 · GPL-3.0</sub>
 - **[HA-Firemote](https://github.com/PRProd/HA-Firemote)** · ★ 1.1k<br>A Home Assistant remote for Fire TV, Android TV, Apple TV, Roku, Xiaomi boxes and more.<br><sub>updated 2026-03 · GPL-3.0</sub>
-- **[skyadb](https://github.com/sky22333/skyadb)** · ★ 788 · 📱 🤖<br>An ADB helper that runs on an Android phone: wireless pairing, app management, file transfer, screenshots and a virtual remote, with optional LLM control.<br><sub>updated 2026-11 · GPL-3.0</sub>
-- **[openshelf](https://github.com/wingedpanther/openshelf)** · ★ 505 · 🆕<br>An app store for Android TV that installs open-source TV apps from GitHub releases using only the remote.<br><sub>updated 2026-11 · GPL-3.0</sub>
-- **[matvt](https://github.com/virresh/matvt)** · ★ 394<br>A virtual mouse for Android TV driven by the remote, for apps that don't support it.<br><sub>updated 2026-01 · GPL-3.0</sub><br><sub>💡 Follow the after-install steps in the README or you may need to recover the device</sub>
+- **[skyadb](https://github.com/sky22333/skyadb)** · ★ 810 · 📱 🤖<br>An ADB helper that runs on an Android phone: wireless pairing, app management, file transfer, screenshots and a virtual remote, with optional LLM control.<br><sub>updated 2026-11 · GPL-3.0</sub>
+- **[matvt](https://github.com/virresh/matvt)** · ★ 398<br>A virtual mouse for Android TV driven by the remote, for apps that don't support it.<br><sub>updated 2026-01 · GPL-3.0</sub><br><sub>💡 Follow the after-install steps in the README or you may need to recover the device</sub>
 - **[MacTV](https://github.com/pengchujin/MacTV)** · ★ 94<br>Makes a TV a better Mac display: control the TV's volume and inputs from the Mac over HDMI-CEC, and the Mac from the TV remote.<br><sub>updated 2026-10 · MIT</sub>
 
 <a id="cat-kids"></a>
@@ -193,9 +193,9 @@ The same ADB approach also works for system ads and bloat on Android phones.
 
 TV apps that tie screen time to learning, with offline question banks.
 
-- **[StudyOnTV](https://github.com/chadyi/StudyOnTV)** · ★ 1.8k · 🆕<br>Learn first, watch later, on Android TVs, tablets and phones, with no server to run.<br><sub>updated 2026-11</sub>
-- **[PoHW](https://github.com/jagerzhang/PoHW)** · ★ 119 · 🆕<br>Pops up a full-screen question on a schedule; answer it to keep watching. Offline by default, no data collected.<br><sub>updated 2026-11</sub>
-- **[GrowQuizLauncher](https://github.com/1zzzzzlll/GrowQuizLauncher)** · ★ 50 · 🆕<br>A kids' launcher based on Plume Launcher that asks a question on a timer before returning to cartoons.<br><sub>updated 2026-11 · GPL-3.0</sub>
+- **[StudyOnTV](https://github.com/chadyi/StudyOnTV)** · ★ 1.9k · 🆕<br>Learn first, watch later, on Android TVs, tablets and phones, with no server to run.<br><sub>updated 2026-11</sub>
+- **[PoHW](https://github.com/jagerzhang/PoHW)** · ★ 124 · 🆕<br>Pops up a full-screen question on a schedule; answer it to keep watching. Offline by default, no data collected.<br><sub>updated 2026-11</sub>
+- **[GrowQuizLauncher](https://github.com/1zzzzzlll/GrowQuizLauncher)** · ★ 51 · 🆕<br>A kids' launcher based on Plume Launcher that asks a question on a timer before returning to cartoons.<br><sub>updated 2026-11 · GPL-3.0</sub>
 
 <a id="faq"></a>
 ## FAQ
@@ -229,9 +229,9 @@ It picks two or three entries for your brand, the devices you have and the risk 
 
 | Project | Description | ⭐ | Last update |
 |---|---|---:|---|
-| [awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) | Android apps that use Shizuku. | 11.0k | 2026-11 |
+| [awesome-shizuku](https://github.com/timschneeb/awesome-shizuku) | Android apps that use Shizuku. | 11.1k | 2026-11 |
 | [Awesome-Android-TV-FOSS-Apps](https://github.com/Generator/Awesome-Android-TV-FOSS-Apps) | Free and open-source Android TV apps. | 1.7k | 2026-11 |
-| [awesome-webos](https://github.com/tolgakurtuluss/awesome-webos) | Apps, launchers, root tools and guides for LG webOS. | 312 | 2026-11 |
+| [awesome-webos](https://github.com/tolgakurtuluss/awesome-webos) | Apps, launchers, root tools and guides for LG webOS. | 330 | 2026-11 |
 
 <a id="contributing"></a>
 ## Contributing
